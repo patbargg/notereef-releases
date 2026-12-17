@@ -1,1 +1,0 @@
-import{V as e,z as t}from"./scope-9vqudv_f.js";var n=[`page-links`];function r(){return e({queryKey:n,queryFn:async()=>{let{data:e,error:n}=await t.from(`page_links`).select(`source_id, target_id`);if(n)throw n;return e}})}async function i(e,n){let{error:r}=await t.rpc(`set_page_links`,{p_source:e,p_targets:n});if(r)throw r}export{i as n,r,n as t};

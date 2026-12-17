@@ -1,1 +1,0 @@
-import{o as e}from"./rolldown-runtime-C0FnF6B9.js";import{y as t}from"./i18n-CXbvhXxg.js";var n=e(t(),1),r=window.matchMedia(`(max-width: 767px)`);function i(e){return r.addEventListener(`change`,e),()=>r.removeEventListener(`change`,e)}var a=()=>window.matchMedia(`(hover: none)`).matches,o=()=>(0,n.useSyncExternalStore)(i,()=>r.matches);export{o as n,a as t};
